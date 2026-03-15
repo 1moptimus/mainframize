@@ -1,0 +1,7 @@
+/* Layout Styles */
+.main-content {
+  /* Ensure main content pushes footer to bottom */
+  min-height: calc(100vh - 80px - 300px); /* Approx Header + Footer height */
+  display: flex;
+  flex-direction: column;
+}
